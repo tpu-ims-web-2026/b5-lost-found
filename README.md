@@ -4,3 +4,5 @@
 
 **Members:**
 - İsmail Kerem Gözükara
+- Mert Ali Şenyıldız
+- 
