@@ -7,7 +7,7 @@
 - **GitHub Deposu:** https://github.com/tpu-ims-web-2026/b5-lost-found
 
 ## Test Hesapları
-- **Yönetici (Admin):** `kerem@campus.edu.tr` / `KENDI_SIFRENI_YAZ`
+- **Yönetici (Admin):** `gozukaraismailkerem@gmail.com` / `20022006`
 - **Yeni Üye Kaydı:** Sağ üstteki **Kayıt Ol** sayfasından yeni üyelik oluşturularak tüm ilan ve talep özellikleri test edilebilir.
 
 ## Özellikler ve Mimari
